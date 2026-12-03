@@ -1,6 +1,6 @@
 # 🧠 Assistente Inteligente de Tarefas (StackSpot AI)
 
-Aplicação de terminal (CLI) em Python que transforma solicitações em linguagem natural em ações reais usando **StackSpot AI (Tool Calling)**, valida os dados com **Pydantic** e salva localmente em **JSON** e **SQLite** (`tarefas_v3.db`).
+Um assistente de terminal em Python que funciona como uma secretária pessoal: você conversa com ele em linguagem natural para criar, listar, atualizar ou excluir tarefas, e ele tira dúvidas quando falta alguma informação antes de salvar tudo automaticamente no seu computador.
 
 ## Como usar:
 
